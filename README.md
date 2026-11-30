@@ -1,3 +1,5 @@
+![Banner](banner.png)
+
 # Anjana Mahendran
 
 ### Instrumentation & Control Engineer
