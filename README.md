@@ -6,7 +6,7 @@
 
 **Process Instrumentation | PLC & Industrial Automation | Process Control | Measurement Systems**
 
-M.Tech graduate in Instrumentation and Control Engineering with a B.Tech in Electrical and Electronics Engineering. Focused on process instrumentation, industrial automation, control systems and measurement technologies. Developed control-system projects using CODESYS and MATLAB, with academic and internship experience in sensor measurement, equipment testing and system validation.
+M.Tech graduate in Instrumentation and Control Engineering with a B.Tech in Electrical and Electronics Engineering. Focused on process instrumentation, industrial automation, process control and measurement systems. Developed PLC-based control applications using CODESYS and MATLAB, with academic project and internship experience in sensor measurement, equipment testing and system validation..
 
 ---
 
@@ -92,9 +92,11 @@ Developed a sensor-based monitoring system for fault detection and localization 
 
 **Embedded Systems and Automation Intern – KELTRON Knowledge Centre**
 
-- Designed and tested control circuits for signal interfacing and automation.
-- Implemented and validated motor-control and sensor-based automation systems.
-- Developed IoT-based interfaces for real-time sensor and control monitoring.
+- Worked with microcontrollers, sensor interfacing and embedded-system development using Proteus.
+
+- Implemented and tested motor-control and sensor-based automation models.
+
+- Explored IoT-based monitoring and control interfaces using Blynk.
 
 ---
 
