@@ -19,7 +19,7 @@ M.Tech graduate in Instrumentation and Control Engineering with a B.Tech in Elec
 | PLC & Industrial Automation | CODESYS V3.5, IEC 61131-3 Structured Text, Function Blocks, Alarm & Interlock Logic, WebVisu |
 | Electrical & Embedded Systems | Circuit Analysis, C/C++, Microcontroller Programming, Sensor Interfacing, IoT |
 | Simulation & Testing | MATLAB, Simulink, LabVIEW, Proteus, System Validation |
-| Industrial Knowledge | DCS/SCADA Concepts, Industrial Safety, Risk Assessment |
+| Industrial Systems & Safety | DCS/SCADA Concepts, Industrial Safety, Risk Assessment |
 | Design Tools | Altium Designer |
 
 ---
