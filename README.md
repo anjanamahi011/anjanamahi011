@@ -6,7 +6,7 @@
 
 **Process Instrumentation | PLC & Industrial Automation | Process Control | Measurement Systems**
 
-M.Tech graduate in Instrumentation and Control Engineering with a B.Tech in Electrical and Electronics Engineering. Focused on process instrumentation, industrial automation, process control and measurement systems. Developed PLC-based control applications using CODESYS and MATLAB, with academic project and internship experience in sensor measurement, equipment testing and system validation.
+M.Tech graduate in Instrumentation and Control Engineering with a B.Tech in Electrical and Electronics Engineering. Focused on process instrumentation, industrial automation, process control and measurement systems. Developed a CODESYS-based PLC heat exchanger temperature controller and MATLAB control simulations, with academic project and internship experience in sensor measurement, equipment testing and system validation.
 
 ---
 
